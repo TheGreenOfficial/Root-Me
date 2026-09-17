@@ -2,16 +2,11 @@
 
 I’m publishing **Root-Me writeups** here for learning and documentation purposes.
 
-If you don't want that people solve all challanges from flags in writeups then:
+If you don't want that people solve challanges from flags in writeups then:
 - Rotate flags periodically
 - Validate dynamically
 <br><br>
 If you want any content to be **private or removed**, just open an **issue** or notify me somehow.
-
----
-
-🔗 For better readability use my [site](https://sangampaudel.info.np/main.php?category=Root-Me&layout=grid):<br>
-&nbsp;&nbsp;&nbsp;``` https://sangampaudel.info.np ```
 
 ---
 
